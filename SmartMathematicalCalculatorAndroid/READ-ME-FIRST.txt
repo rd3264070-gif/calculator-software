@@ -1,0 +1,27 @@
+SMART MATHEMATICAL CALCULATOR — ANDROID PROJECT
+
+This project is based on the uploaded Mathematicalcalculation.cpp source:
+- Addition
+- Subtraction
+- Multiplication
+- Division, with division-by-zero protection
+- Two numeric inputs and two-decimal result display
+
+The original desktop C++ console source uses Windows console commands such as
+system("color"), system("title"), and system("cls"). Those commands are not
+used in Android. The arithmetic operations are implemented in native C++ and
+called from the Java Android interface through JNI.
+
+UPLOAD:
+1. Extract this ZIP.
+2. Open your GitHub repository.
+3. Use Add file > Upload files.
+4. Upload the contents while preserving the CalculatorAndroid folder and
+   the .github/workflows folder at the repository root.
+5. Commit to the main branch.
+6. Open Actions and run "Build Smart Mathematical Calculator APK".
+7. When successful, download the artifact named
+   SmartMathematicalCalculator-debug-apk and extract app-debug.apk.
+
+Do not upload the outer ZIP itself if you want GitHub Actions to build it.
+This is a debug APK for testing, not a Play Store release.
